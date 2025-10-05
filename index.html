@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas Martínez - Fotógrafo</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #ffffff;
+            min-height: 100vh;
+            padding: 20px;
+            color: #1a1a1a;
+        }
+
+        .container {
+            max-width: 450px;
+            margin: 0 auto;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .subtitle {
+            color: #ff6b6b;
+            font-size: 16px;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .quote {
+            text-align: center;
+            font-style: italic;
+            color: #666;
+            font-size: 15px;
+            margin: 30px 0;
+            padding: 0 20px;
+            line-height: 1.6;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin: 35px 0;
+        }
+
+        .gallery-item {
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gallery-item::after {
+            content: '📷';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 24px;
+            opacity: 0.3;
+        }
+
+        .specialties {
+            margin: 35px 0;
+        }
+
+        .specialty-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .specialty-tag {
+            background: #1a1a1a;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 400;
+        }
+
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #e0e0e0, transparent);
+            margin: 35px 0;
+        }
+
+        .buttons {
+            margin-top: 35px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 18px;
+            margin: 14px 0;
+            border-radius: 8px;
+            text-decoration: none;
+            text-align: center;
+            font-weight: 500;
+            font-size: 15px;
+            transition: all 0.4s ease;
+            border: none;
+            cursor: pointer;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: #1a1a1a;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #ff6b6b;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1a1a1a;
+            border: 2px solid #1a1a1a;
+        }
+
+        .btn-secondary:hover {
+            background: #1a1a1a;
+            color: white;
+        }
+
+        .btn-accent {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            color: white;
+        }
+
+        .btn-accent:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #1a1a1a;
+            border: 1px solid #e0e0e0;
+        }
+
+        .btn-outline:hover {
+            background: #f8f8f8;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid #f0f0f0;
+            text-align: center;
+        }
+
+        .footer-brand {
+            color: #999;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        .footer-brand span {
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 36px;
+            }
+
+            .gallery {
+                gap: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="icon">📸</div>
+            <h1>Lucas Martínez</h1>
+            <div class="subtitle">Fotógrafo</div>
+        </div>
+
+        <div class="quote">
+            "Capturando momentos que cuentan historias"
+        </div>
+
+        <div class="gallery">
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+        </div>
+
+        <div class="specialties">
+            <div class="specialty-list">
+                <div class="specialty-tag">Bodas</div>
+                <div class="specialty-tag">Eventos</div>
+                <div class="specialty-tag">Producto</div>
+                <div class="specialty-tag">Retrato</div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="buttons">
+            <a href="https://www.instagram.com/tapcard.rosario/" class="btn btn-primary">
+                Ver Portfolio
+            </a>
+
+            <a href="https://wa.me/5493413245783?text=Hola%20Lucas%2C%20quiero%20consultar%20por%20una%20sesión%20fotográfica"
+                class="btn btn-accent">
+                Consultar Disponibilidad
+            </a>
+
+            <a href="mailto:ignaciocolletti@gmail.com" class="btn btn-secondary">
+                Enviar Email
+            </a>
+
+            <button onclick="downloadVCard()" class="btn btn-outline">
+                Guardar Contacto
+            </button>
+        </div>
+
+        <div class="footer">
+            <div class="footer-brand">POWERED BY <span>TAPCARD ROSARIO</span></div>
+        </div>
+    </div>
+
+    <script>
+        function downloadVCard() {
+            const vcard = `BEGIN:VCARD
+VERSION:3.0
+FN:Lucas Martínez
+TEL;TYPE=CELL:+5493413245783
+EMAIL:ignaciocolletti@gmail.com
+ORG:Fotógrafo Profesional
+TITLE:Fotógrafo
+URL:https://www.instagram.com/tapcard.rosario/
+ADR;TYPE=WORK:;;Rosario;Santa Fe;;Argentina
+END:VCARD`;
+
+            const blob = new Blob([vcard], { type: 'text/vcard' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'lucas-martinez.vcf';
+            link.click();
+        }
+    </script>
+</body>
+
+</html>
